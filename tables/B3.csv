@@ -1,0 +1,5 @@
+Comparator,Improved,Worsened,Difference (pp),98.75% interval (pp)
+Static protection,228,59,−11.27,"[−13.93, −8.60]"
+Calibrated random,258,95,−10.87,"[−14.00, −7.87]"
+Strong restriction,"1,307",0,−87.13,"[−89.20, −85.00]"
+Risk smoothing,609,63,−36.40,"[−39.97, −32.80]"

@@ -1,0 +1,13 @@
+Task and base,Pairs,Base successes,PSY successes,All overrides,Net gain per pair
+Core B,"1,200",393,"1,055","4,553",+0.51373
+Core C,"1,200","1,187","1,196",410,+0.00408
+Navigation B,200,193,200,197,+0.02515
+Navigation C,200,200,200,0,0.00000
+Scheduling B,200,162,175,382,+0.04590
+Scheduling C,200,182,192,296,+0.03520
+Tier 2 B,96,78,90,138,+0.11063
+Tier 2 C,96,82,92,125,+0.09115
+Maintenance B,"1,024",0,29,476,+0.02367
+Maintenance C,"1,024",0,0,0,0.00000
+Milling B,"1,024",89,177,"2,717",+0.05940
+Milling C,"1,024",170,182,168,+0.01008

@@ -1,0 +1,5 @@
+Insert set,Starting point,Mean error,MAE,RMSE,90% coverage
+Set 9,Last reading,-0.0037,0.0375,0.0442,4/5
+Set 9,First reading only,-0.0205,0.0293,0.0375,4/5
+Set 10,Last reading,-0.0023,0.0168,0.0198,4/5
+Set 10,First reading only,+0.0183,0.0228,0.0252,5/5

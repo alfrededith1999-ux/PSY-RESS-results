@@ -1,0 +1,7 @@
+Condition,Completed,Safety failures,Deadline failures,All failures,Total overrides
+Frozen base controller,728,772,0,772,0
+Full state-dependent regulation,"1,325",147,28,175,"5,853"
+Static protection,"1,156",337,7,344,"4,247"
+Calibrated random overrides,"1,162",329,9,338,"5,821"
+Strong restriction,18,0,"1,482","1,482","6,919"
+Risk smoothing,779,704,17,721,833

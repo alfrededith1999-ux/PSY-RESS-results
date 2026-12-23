@@ -1,0 +1,12 @@
+Task,Comparator,Settings,Success rate,Net utility,Both higher
+Workload,Base alone,14,14 / 0 / 0,14 / 0 / 0,14
+Navigation,Base alone,14,7 / 7 / 0,7 / 7 / 0,7
+Scheduling,Base alone,14,14 / 0 / 0,14 / 0 / 0,14
+Tier 1,Simple protection,42,19 / 12 / 11,25 / 8 / 9,19
+Tier 1,First decision only,6,5 / 1 / 0,5 / 1 / 0,5
+Tier 2,Base alone,70,70 / 0 / 0,70 / 0 / 0,70
+Maintenance,Base alone,56,18 / 38 / 0,18 / 30 / 8,18
+Milling 0.75 mm,Base alone,56,1 / 49 / 6,0 / 44 / 12,0
+Milling 1.5 mm,Base alone,56,26 / 15 / 15,22 / 8 / 26,22
+Milling 0.75 mm,Planner,56,5 / 36 / 15,7 / 34 / 15,5
+Milling 1.5 mm,Planner,56,4 / 37 / 15,15 / 28 / 13,4

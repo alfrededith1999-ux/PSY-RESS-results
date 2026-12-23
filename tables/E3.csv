@@ -1,0 +1,23 @@
+Task,Comparator,Base,Settings,Success rate,Net utility,Both higher
+Workload,Base alone,B,7,7 / 0 / 0,7 / 0 / 0,7
+Workload,Base alone,C,7,7 / 0 / 0,7 / 0 / 0,7
+Navigation,Base alone,B,7,7 / 0 / 0,7 / 0 / 0,7
+Navigation,Base alone,C,7,0 / 7 / 0,0 / 7 / 0,0
+Scheduling,Base alone,B,7,7 / 0 / 0,7 / 0 / 0,7
+Scheduling,Base alone,C,7,7 / 0 / 0,7 / 0 / 0,7
+Tier 1,Simple protection,B,21,5 / 5 / 11,11 / 1 / 9,5
+Tier 1,Simple protection,C,21,14 / 7 / 0,14 / 7 / 0,14
+Tier 1,First decision only,B,3,3 / 0 / 0,3 / 0 / 0,3
+Tier 1,First decision only,C,3,2 / 1 / 0,2 / 1 / 0,2
+Tier 2,Base alone,B,35,35 / 0 / 0,35 / 0 / 0,35
+Tier 2,Base alone,C,35,35 / 0 / 0,35 / 0 / 0,35
+Maintenance,Base alone,B,28,18 / 10 / 0,18 / 2 / 8,18
+Maintenance,Base alone,C,28,0 / 28 / 0,0 / 28 / 0,0
+Milling 0.75 mm,Base alone,B,28,1 / 27 / 0,0 / 22 / 6,0
+Milling 0.75 mm,Base alone,C,28,0 / 22 / 6,0 / 22 / 6,0
+Milling 1.5 mm,Base alone,B,28,19 / 9 / 0,16 / 3 / 9,16
+Milling 1.5 mm,Base alone,C,28,7 / 6 / 15,6 / 5 / 17,6
+Milling 0.75 mm,Planner,B,28,5 / 8 / 15,7 / 6 / 15,5
+Milling 0.75 mm,Planner,C,28,0 / 28 / 0,0 / 28 / 0,0
+Milling 1.5 mm,Planner,B,28,4 / 10 / 14,13 / 5 / 10,4
+Milling 1.5 mm,Planner,C,28,0 / 27 / 1,2 / 23 / 3,0

@@ -1,0 +1,9 @@
+Added units,Base controller,Failure to success,Success to failure,Added fees per episode,Net utility difference per episode
+0,Direct action,90,4,0.0403,+0.0437
+0,State protection,54,0,0.0391,+0.0137
+0.5,Direct action,95,4,0.0409,+0.0479
+0.5,State protection,73,5,0.0599,+0.0065
+1,Direct action,104,6,0.0415,+0.0542
+1,State protection,96,6,0.0650,+0.0229
+2,Direct action,123,3,0.0447,+0.0725
+2,State protection,140,7,0.0711,+0.0588

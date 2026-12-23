@@ -1,0 +1,90 @@
+file,reference,type,rows,columns,description
+results/fixed_rule/07_paired_contrasts.csv,"Supplement F, Data 2 / B",archived summary,20,25,07_PAIRED_CONTRASTS.csv
+results/tasks_tier1/10_primary_core_fee_family.csv,"Supplement F, Data 3 / C",archived summary,28,19,10_PRIMARY_CORE_FEE_FAMILY.csv
+results/tasks_tier1/11_paired_utility_decomposition.csv,"Supplement F, Data 3 / C",archived summary,42,15,11_PAIRED_UTILITY_DECOMPOSITION.csv
+results/tasks_tier1/12_policy_evaluation_price_matrix.csv,"Supplement F, Data 3 / C",archived summary,294,8,12_POLICY_EVALUATION_PRICE_MATRIX.csv
+results/tasks_tier1/13_secondary_comparisons.csv,"Supplement F, Data 3 / C",archived summary,296,18,13_SECONDARY_COMPARISONS.csv
+results/tasks_tier1/14_ablation_results.csv,"Supplement F, Data 3 / C",archived summary,90,19,14_ABLATION_RESULTS.csv
+results/tasks_tier1/15_price_ladder_results.csv,"Supplement F, Data 3 / C",archived summary,42,25,15_PRICE_LADDER_RESULTS.csv
+results/tasks_tier2/17_paired_comparisons.csv,"Supplement F, Data 4 / C",archived summary,210,37,17_PAIRED_COMPARISONS.csv
+results/demand_increments/19_primary_family.csv,"Supplement F, Data 5 / S2",archived summary,8,12,19_PRIMARY_FAMILY.csv
+results/demand_increments/20_net_benefit_components.csv,"Supplement F, Data 5 / S2",archived summary,8,29,20_NET_BENEFIT_COMPONENTS.csv
+results/demand_increments/21_jump_changes_within_method.csv,"Supplement F, Data 5 / S2",archived summary,12,23,21_JUMP_CHANGES_WITHIN_METHOD.csv
+results/feedback/27_paired_overall.csv,"Supplement F, Data 6 / D",archived summary,24,6,27_paired_overall.csv
+results/milling_original/33_primary_psy_vs_base.csv,"Supplement F, Data 7 / D",archived summary,56,23,33_PRIMARY_PSY_VS_BASE.csv
+results/milling_original/34_secondary_psy_vs_threshold.csv,"Supplement F, Data 7 / D",archived summary,56,19,34_SECONDARY_PSY_VS_THRESHOLD.csv
+results/milling_original/35_model_law_sensitivity.csv,"Supplement F, Data 7 / D",archived summary,240,14,35_MODEL_LAW_SENSITIVITY.csv
+results/milling_075/arm_outcomes.csv,Supplement H,archived summary,336,30,ARM_OUTCOMES.csv
+results/milling_075/base_action_agreement.csv,Supplement H,archived summary,8,8,BASE_ACTION_AGREEMENT.csv
+results/milling_075/base_capability.csv,Supplement H,archived summary,8,8,BASE_CAPABILITY.csv
+results/milling_075/demand_interactions.csv,Supplement H,archived summary,336,19,DEMAND_INTERACTIONS.csv
+results/milling_075/fee_by_override_count.csv,Supplement H,archived summary,42,7,FEE_BY_OVERRIDE_COUNT.csv
+results/milling_075/model_expectations.csv,Supplement H,archived summary,240,16,MODEL_EXPECTATIONS.csv
+results/milling_075/policy_action_agreement.csv,Supplement H,archived summary,112,20,POLICY_ACTION_AGREEMENT.csv
+results/milling_075/policy_evaluation_price_matrix.csv,Supplement H,archived summary,1568,14,POLICY_EVALUATION_PRICE_MATRIX.csv
+results/milling_075/primary_strong_reference.csv,Supplement H,archived summary,224,26,PRIMARY_STRONG_REFERENCE.csv
+results/milling_075/secondary_vs_base.csv,Supplement H,archived summary,448,19,SECONDARY_VS_BASE.csv
+results/milling_075/success_cost_decomposition.csv,Supplement H,archived summary,336,18,SUCCESS_COST_DECOMPOSITION.csv
+results/milling_150/arm_fee_shock.csv,Supplement I,archived summary,168,26,arm_fee_shock.csv
+results/milling_150/paired_contrasts.csv,Supplement I,archived summary,112,31,paired_contrasts.csv
+results/milling_150/evaluation_price_matrix.csv,Supplement I,archived summary,1176,8,evaluation_price_matrix.csv
+results/milling_updated/arm_summary.csv,Supplement J,archived summary,280,21,arm_summary.csv
+results/milling_updated/all_paired_contrasts.csv,Supplement J,archived summary,448,28,all_paired_contrasts.csv
+results/milling_updated/primary_56.csv,Supplement J,archived summary,56,40,primary_56.csv
+results/maintenance/arm_results.csv,Supplement N,archived summary,64,16,ARM_RESULTS.csv
+results/maintenance/paired_net_benefit.csv,Supplement N,archived summary,56,45,PAIRED_NET_BENEFIT.csv
+results/maintenance/exact_model_check.csv,Supplement N,archived summary,56,7,EXACT_MODEL_CHECK.csv
+results/maintenance/base_interactions.csv,Supplement N,archived summary,28,10,BASE_INTERACTIONS.csv
+results/maintenance/demand_interactions.csv,Supplement N,archived summary,42,10,DEMAND_INTERACTIONS.csv
+results/maintenance/fee_interactions.csv,Supplement N,archived summary,48,18,FEE_INTERACTIONS.csv
+tables/T3.csv,Table 3,reported summary,4,6,Failures among 500 matched instances at each hazard level in the original workload task.
+tables/T4.csv,Table 4,reported summary,12,6,Mission outcomes with and without PSY at a fee of 0.01 per change.
+tables/T6.csv,Table 6,reported summary,7,5,"Net additional compliant orders and executed overrides under fixed-forecast PSY at seven fees, by base controller, under stable demand."
+tables/T7.csv,Table 7,reported summary,6,6,"Cutting after replacement, delivery and charges in 1,024 paired orders at 0.75 mm with four extra units, base controller B and a fee of 0.10."
+tables/T8.csv,Table 8,reported summary,5,4,"Compliant orders, overrides and net utility differences per order for updated and fixed-forecast PSY in selected conditions."
+tables/T9.csv,Table 9,reported summary,11,6,Direction of changes in mission reliability and net utility across tested settings.
+tables/S1.csv,Supplementary Table S1,reported summary,4,6,Components of the tier 1 core-task utility difference between PSY and simple protection at the same fee.
+tables/S2.csv,Supplementary Table S2,reported summary,8,6,Success and override costs across demand increments in the artificial system.
+tables/S3.csv,Supplementary Table S3,reported summary,6,6,Terminal outcomes and override counts in the original artificial task.
+tables/A1a.csv,Table A.1(a),reported summary,6,4,Archived window-specific associations of depression with subsequent anxiety.
+tables/A1b.csv,Table A.1(b),reported summary,3,3,Archived indirect associations between early resources and subsequent symptom changes through change in net coping.
+tables/A2.csv,Table A.2,reported summary,8,8,Workers with available scores at each survey.
+tables/A3.csv,Table A.3,reported summary,5,5,"Within-person changes across repeated measurements with the same instrument, n (%)."
+tables/A4.csv,Table A.4,reported summary,6,4,"Standardized associations in both directions, with 95% intervals."
+tables/B1.csv,Table B.1,reported summary,3,4,"Terminal outcomes in 1,500 paired scenarios in the original task."
+tables/B2.csv,Table B.2,reported summary,3,5,Outcomes under Full Regulation among the 772 instances that failed under Base.
+tables/B3.csv,Table B.3,reported summary,4,5,"Post hoc paired differences in any irreversible failure, Full Regulation minus each control."
+tables/C1.csv,Table C.1,reported summary,7,5,Differences in net utility and total failure between PSY and simple protection in the tier 1 core task.
+tables/C2.csv,Table C.2,reported summary,7,5,Net utility differences from the corresponding base controllers in the full tier 2 environment.
+tables/C3.csv,Table C.3,reported summary,6,7,Where the predictive supervisor gained completions at a fee of 0.01 per change.
+tables/C4.csv,Table C.4,reported summary,6,8,Success counts and net utility differences at the tier 1 reference fee of 0.01.
+tables/C5.csv,Table C.5,reported summary,6,7,Repeated supervision compared with intervention on the first step only at 0.01.
+tables/C6.csv,Table C.6,reported summary,10,7,"PSY minus the corresponding tier 2 base at 0.01, with 96 pairs per row."
+tables/D1.csv,Table D.1,reported summary,7,7,Sampled and model-based net utility differences for PSY versus its base controller at the largest order increase.
+tables/D3.csv,Table D.3,reported summary,4,5,Episode and action counts in the online feedback experiment.
+tables/E3.csv,Table E.3,reported summary,22,7,"Directions of the paired estimates behind Table 9, by base policy."
+tables/G1.csv,Table G.1,reported summary,14,3,Outcomes and override charges under the calibration distribution.
+tables/G2.csv,Table G.2,reported summary,14,3,Outcomes and override charges under the held-out distribution.
+tables/I3.csv,Table I.3,reported summary,7,5,Differences in net utility between PSY and each comparator One-period base.
+tables/I4.csv,Table I.4,reported summary,7,5,Differences in net utility between PSY and each comparator Three-period base.
+tables/J2.csv,Table J.2,reported summary,7,5,"Updated PSY minus fixed PSY, based on 1,024 pairs per condition One-period base."
+tables/J3.csv,Table J.3,reported summary,7,5,Updated PSY minus full-horizon planning with the same forecast update One-period base.
+tables/J4.csv,Table J.4,reported summary,7,5,"Updated PSY minus fixed PSY, based on 1,024 pairs per condition Three-period base."
+tables/J5.csv,Table J.5,reported summary,7,5,Updated PSY minus full-horizon planning with the same forecast update Three-period base.
+tables/L2.csv,Table L.2,reported summary,4,6,Wear forecast errors from two initialization schemes in the held-out insert sets (mm)
+tables/L3.csv,Table L.3,reported summary,2,5,Errors in maximum flute wear (µm) when the complete c1 wear curve was applied to 315 cuts on each held-out cutter. Signed errors are predicted minus observed wear. Final-cut error omitted.
+tables/L4.csv,Table L.4,reported summary,7,5,Fixed-forecast PSY versus the base controller at seven fees under stable demand
+tables/L5.csv,Table L.5,reported summary,2,3,Direction of the primary comparisons by wear distribution at a depth of cut of 0.75 mm
+tables/L6.csv,Table L.6,reported summary,7,3,"PSY minus full-horizon planning with the held-out wear distribution, 0.75 mm depth and four additional units"
+tables/L7.csv,Table L.7,reported summary,7,6,Base performance and incremental value of supervision in two holdout conditions
+tables/L8.csv,Table L.8,reported summary,2,4,"Net utility per order for PSY minus its base controller at 0.75 mm depth of cut, four additional units and a fee of 0.01 per override. The sample estimates reproduce Table D.1 (1,024 paired scenarios, Appendix F, Data 7, file 33). File 35 integrates the fixed policies under each wear distribution. The paired contrasts in Appendix H use a separate scenario sample."
+tables/L9.csv,Table L.9,reported summary,4,6,"Mean absolute error at the next wear observation for each held-out tool under fixed forecasting, updated forecasting and carry-forward of the last reading."
+tables/L10.csv,Table L.10,reported summary,5,5,Paired outcomes for updated PSY versus fixed PSY at the same fee
+tables/L11.csv,Table L.11,reported summary,5,4,"How forecast updating changed actions, compliance and net utility"
+tables/L13.csv,Table L.13,reported summary,8,9,"Incremental net utility of forecast updating for all 56 combinations of base controller, added demand and override fee."
+tables/L14.csv,Table L.14,reported summary,14,6,"All fourteen settings with four additional units due at 0.75 mm. Each pair of counts lists the base policy first, then PSY. One compliant order has unit value."
+tables/L15.csv,Table L.15,reported summary,6,6,Number of settings by direction of the two net utility differences.
+tables/M1.csv,Table M.1,reported summary,8,2,Terminal capital under regulation minus terminal capital under the base policy.
+tables/N1.csv,Table N.1,reported summary,28,7,"Demand tracking with and without PSY, 1,024 pairs per setting."
+tables/N2.csv,Table N.2,reported summary,7,7,PSY relative to the operating-cost policy C for each of the four demand schedules.
+tables/N3.csv,Table N.3,reported summary,4,5,First override under nominal demand with B and a fee of 0.01.

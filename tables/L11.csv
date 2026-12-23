@@ -1,0 +1,6 @@
+Action sequence,Compliance: fixed to updated,Pairs,Net utility changed
+Same,Same status,"54,166",0
+Different,Failed → compliant,232,232
+Different,Compliant → failed,241,241
+Different,Same status,"2,705","1,847"
+Total,All pairs,"57,344","2,320"

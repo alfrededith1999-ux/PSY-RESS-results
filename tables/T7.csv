@@ -1,0 +1,7 @@
+Cutting resumed,Order compliant,Orders,Overrides,Fees,Net change
+No → Yes,No → Yes,11,15,1.5,+9.5
+No → Yes,No → No,65,136,13.6,−13.6
+Yes → Yes,Yes → Yes,388,2,0.2,−0.2
+Yes → Yes,No → No,387,70,7.0,−7.0
+No → No,No → No,173,0,0.0,0.0
+Batch total,,"1,024",223,22.3,−11.3

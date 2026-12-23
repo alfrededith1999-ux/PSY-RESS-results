@@ -1,0 +1,5 @@
+"Controller, fee",Failure to success,Success to failure,Success component,Fee component,Net utility difference
+"B, 0.01",1,123,−0.10167,−0.00720,−0.10887
+"B, 0.10",17,23,−0.00500,+0.13742,+0.13242
+"C, 0.01",12,3,+0.00750,−0.00342,+0.00408
+"C, 0.10",10,0,+0.00833,−0.00667,+0.00167

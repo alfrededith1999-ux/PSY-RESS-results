@@ -1,0 +1,8 @@
+Fee per override,"B (one period), net additional orders","B (one period), overrides","C (three periods), net additional orders","C (three periods), overrides"
+0,+88,"2,717",+12,168
+0.0025,+88,"2,717",+12,168
+0.005,+88,"2,717",+12,168
+0.01,+88,"2,717",+12,168
+0.02,+100,"2,617",+12,168
+0.05,+87,"2,320",+12,168
+0.1,+0,31,+12,168

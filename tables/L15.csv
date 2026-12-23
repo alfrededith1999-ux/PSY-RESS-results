@@ -1,0 +1,7 @@
+Depth of cut,PSY vs existing policy,PSY below planner,PSY tied planner,PSY above planner,Row total
+0.75 mm,Below,0,6,6,12
+0.75 mm,Tied,15,28,1,44
+0.75 mm,Above,0,0,0,0
+1.5 mm,Below,3,14,9,26
+1.5 mm,Tied,0,8,0,8
+1.5 mm,Above,10,6,6,22

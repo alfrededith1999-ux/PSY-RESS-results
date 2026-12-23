@@ -1,0 +1,8 @@
+Demand and fee,Base,Policy,Compliant orders,Overrides,Mean net utility
+"Stable, 0.01",B,Base alone,923,0,0.901367
+"Stable, 0.01",B,PSY,923,0,0.901367
+"Stable, 0.01",B,Full-horizon planning,937,30,0.914746
+"Stable, 0.01",C,All three policies,937,0,0.915039
+"Add 4, 0.10",B,Base alone,388,0,0.378906
+"Add 4, 0.10",B,PSY,399,223,0.367871
+"Add 4, 0.10",B,Full-horizon planning,399,235,0.366699

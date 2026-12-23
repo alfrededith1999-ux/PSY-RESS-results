@@ -1,0 +1,7 @@
+Environment and reference,Pairs,Base or reference successes,PSY successes,Net gain in successes,PSY overrides,Utility change per pair
+"Tier 1, base B","1,200",393,"1,055",662,"4,553",+0.51373
+"Tier 1, simple protection on B","1,200","1,177","1,055",−122,"4,553",−0.10887
+"Tier 2, direct action",96,78,90,12,138,+0.11063
+"Tier 2, state protection",96,82,92,10,125,+0.09115
+"Milling, one period","1,024",89,177,88,"2,717",+0.05940
+"Milling, three periods","1,024",170,182,12,168,+0.01008

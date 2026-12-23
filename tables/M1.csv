@@ -1,0 +1,9 @@
+Predictor,Terminal capital difference
+Ridge,+0.032697
+Random Forest,+0.053407
+HistGBM,+0.223924
+MLP,+0.079114
+GRU,+0.020732
+Transformer,+0.049596
+XGBoost,+0.152774
+Equally weighted mean,+0.087463
